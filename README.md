@@ -10,6 +10,14 @@
 
 A one-page A4 resume for data analysts, BI developers and analytics engineers. A serif name and section headings sit over a clean sans body. A tools table pairs each tool with a plain-text level, a compact list shows the dashboards delivered with their users and hours saved, and experience, education and certifications follow with quiet right-aligned dates. One deep forest green accent with pale warm-grey rules, no photo, and it reads well in black and white.
 
+## Who this is for
+
+A one-page A4 resume for data analysts, BI developers and analytics engineers.
+
+## Keywords
+
+Lattice resume template, Lattice resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
